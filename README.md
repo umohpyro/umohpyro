@@ -26,7 +26,8 @@ I'm a full-stack software engineer, a QA and a support engineer in Uyo, Nigeria.
 SDKs for the Nuvion API, independent and MIT licensed, with every call run against the Nuvion sandbox:
 
 - **[Node.js and TypeScript](https://www.npmjs.com/package/@umohpyro/nuvion)** ([source](https://github.com/umohpyro/nuvion-node)): typed, no runtime dependencies, webhook verification, and `transfers.send`, which pays at most once even when the answer is lost
-- **[PHP](https://packagist.org/packages/umohpyro/nuvion)** ([source](https://github.com/umohpyro/nuvion-php))
+- **[PHP](https://packagist.org/packages/umohpyro/nuvion)** ([source](https://github.com/umohpyro/nuvion-php)): no Composer dependencies, so it runs on shared hosting and inside WordPress plugins, with webhook verification and the same `transfers->send()`
+- **[Python](https://pypi.org/project/umohpyro-nuvion/)** ([source](https://github.com/umohpyro/nuvion-python)): typed, sync and async clients, webhook verification, and the same `transfers.send`
 
 Small apps I've built on the Nuvion sandbox, each one complete enough to read and run (no real money moves):
 
