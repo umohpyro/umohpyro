@@ -23,6 +23,11 @@ I'm a full-stack software engineer, a QA and a support engineer in Uyo, Nigeria.
 - [Try the live example](https://better-auth-nuvion-example.umoh.name.ng), with your own Nuvion sandbox key ([source](https://github.com/umohpyro/better-auth-nuvion-example))
 - Start from a [Next.js starter](https://github.com/umohpyro/better-auth-nuvion-starter) ([live](https://better-auth-nuvion-starter.vercel.app), with your own sandbox key) or a [TanStack Start starter](https://github.com/umohpyro/better-auth-nuvion-tanstack-starter): the smallest useful app on each, MIT licensed
 
+SDKs for the Nuvion API, independent and MIT licensed, with every call run against the Nuvion sandbox:
+
+- **[Node.js and TypeScript](https://www.npmjs.com/package/@umohpyro/nuvion)** ([source](https://github.com/umohpyro/nuvion-node)): typed, no runtime dependencies, webhook verification, and `transfers.send`, which pays at most once even when the answer is lost
+- **[PHP](https://packagist.org/packages/umohpyro/nuvion)** ([source](https://github.com/umohpyro/nuvion-php))
+
 Small apps I've built on the Nuvion sandbox, each one complete enough to read and run (no real money moves):
 
 | App                                                            | What it shows                                                                  |
@@ -32,12 +37,14 @@ Small apps I've built on the Nuvion sandbox, each one complete enough to read an
 | [Treasury](https://treasury.umoh.name.ng) ([source][treasury]) | Holding stablecoin, a deposit address per network, and converting with a quote |
 | [Remit](https://remit.umoh.name.ng) ([source][remit])          | Sending money home across currencies, with a quote and delivery tracking       |
 | [Payroll](https://payroll.umoh.name.ng) ([source][payroll])    | Paying contractors abroad: FX quotes, batch payments and a timeline            |
+| [Shop](https://shop.umoh.name.ng) ([source][shop])             | A small coffee store that takes card payments, with no database                |
 
 [mercato]: https://github.com/umohpyro/nuvion-move-funds-nextjs
 [hookline]: https://github.com/umohpyro/nuvion-webhook-inspector
 [treasury]: https://github.com/umohpyro/nuvion-stablecoin-example
 [remit]: https://github.com/umohpyro/nuvion-remittance-example
 [payroll]: https://github.com/umohpyro/nuvion-payroll-example
+[shop]: https://github.com/umohpyro/nuvion-ecommerce-example
 
 Also built on the Nuvion sandbox, with the source kept private for now (the live ones take your own sandbox key):
 
@@ -47,6 +54,7 @@ Also built on the Nuvion sandbox, with the source kept private for now (the live
 - A **[Hookbox](https://hook.umoh.name.ng)** webhook inbox for testing: catch every delivery, check its signature, replay it, and set the response to test retries. Live, with no account and no key; deliveries are deleted after 7 days.
 - An **[onboarding](https://onboard.umoh.name.ng)** example (Vestibule): create individual and business entities, upload documents and follow the review. Live, with your own sandbox key.
 - A **[SaaS onboarding dashboard](https://gangway.umoh.name.ng)** (Gangway): the same journey from the customer's side, from sign-up to a first account. Live, with your own sandbox key.
+- A **[WordPress plugin](https://nuvion-wp.umoh.name.ng)** (Pay by bank for Nuvion): open banking payments in GBP and EUR straight into your own Nuvion account, as a payment form on any page or a WooCommerce checkout option. Live demo store, with your own sandbox key.
 - A **[corridor tester](https://corridors.umoh.name.ng)** that runs payout, receive and funding rails across currencies against the sandbox and shows each request and response as it happens. Live, with your own sandbox key.
 
 ## Earlier
@@ -55,7 +63,7 @@ Also built on the Nuvion sandbox, with the source kept private for now (the live
 
 ## What I work with
 
-- **Build:** TypeScript, Next.js, React Native and Expo, Node.js, Prisma, Better Auth, PostgreSQL and MySQL, Redis, Cloudflare, the WhatsApp Cloud API.
+- **Build:** TypeScript, Next.js, React Native and Expo, Node.js, PHP and WordPress, Prisma, Better Auth, PostgreSQL and MySQL, Redis, Cloudflare, the WhatsApp Cloud API.
 - **Test:** automated browser and API tests with Playwright, and manual testing on the mid-range Android phones people actually carry.
 - **Support:** reading a failing payment or webhook until I can say why, and writing it down so the next person doesn't have to.
 
