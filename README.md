@@ -23,11 +23,15 @@ I'm a full-stack software engineer, a QA and a support engineer in Uyo, Nigeria.
 - [Try the live example](https://better-auth-nuvion-example.umoh.name.ng), with your own Nuvion sandbox key ([source](https://github.com/umohpyro/better-auth-nuvion-example))
 - Start from a [Next.js starter](https://github.com/umohpyro/better-auth-nuvion-starter) ([live](https://better-auth-nuvion-starter.vercel.app), with your own sandbox key) or a [TanStack Start starter](https://github.com/umohpyro/better-auth-nuvion-tanstack-starter): the smallest useful app on each, MIT licensed
 
-SDKs for the Nuvion API, independent and MIT licensed, with every call run against the Nuvion sandbox:
+SDKs for the Nuvion API, independent and MIT licensed, tested against the Nuvion sandbox:
 
 - **[Node.js and TypeScript](https://www.npmjs.com/package/@umohpyro/nuvion)** ([source](https://github.com/umohpyro/nuvion-node)): typed, no runtime dependencies, webhook verification, and `transfers.send`, which pays at most once even when the answer is lost
 - **[PHP](https://packagist.org/packages/umohpyro/nuvion)** ([source](https://github.com/umohpyro/nuvion-php)): no Composer dependencies, so it runs on shared hosting and inside WordPress plugins, with webhook verification and the same `transfers->send()`
 - **[Python](https://pypi.org/project/umohpyro-nuvion/)** ([source](https://github.com/umohpyro/nuvion-python)): typed, sync and async clients, webhook verification, and the same `transfers.send`
+- **[Go](https://pkg.go.dev/github.com/umohpyro/nuvion-go)** ([source](https://github.com/umohpyro/nuvion-go)): standard library only, webhook verification, and the same send that pays at most once
+- **[Rust](https://crates.io/crates/nuvion-unofficial)** ([source](https://github.com/umohpyro/nuvion-rust)): async on Tokio, webhook verification, and the same `transfers().send`
+
+For Laravel, **[`umohpyro/nuvion-laravel`](https://packagist.org/packages/umohpyro/nuvion-laravel)** ([source](https://github.com/umohpyro/nuvion-laravel), [live](https://nuvion-laravel.umoh.name.ng)) takes open banking and bank transfer payments with verified webhooks. It is an early release, run on the sandbox only.
 
 Small apps I've built on the Nuvion sandbox, each one complete enough to read and run (no real money moves):
 
